@@ -59,7 +59,6 @@ main{
 .personaje{
     width: 1300px;
     height: 400px;
-    background-color: blue;
     margin-left: 33px;
     margin-top: 80px;
     display: inline-block;
@@ -67,7 +66,6 @@ main{
 .foto{
     width: 400px;
     height: 400px;
-    background-color: black;
     float: left;
     margin-left: 33px;
     text-align: center;
@@ -96,7 +94,24 @@ main{
 }
 footer{
     width: 1366px;
-    height: 200px;
+    height: auto;
     background-color: darkslategrey;
     margin: 0 auto;
+}
+footer img{
+    width: 100px;
+    height: 80px;
+}
+footer a{
+ display: block;
+ padding: 10px;
+ color: white;
+ text-decoration: none;
+}
+footer a:hover{
+    text-decoration: dashed
+}
+footer p{
+    padding: 10px;
+    color: white;
 }
